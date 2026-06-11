@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora Costa Rica - Parques Nacionales</title>
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        /* Un pequeño estilo temporal para el botón de ir arriba */
+        #btnSubir {
+            display: none; /* Oculto por defecto */
+            position: fixed; /* Fijo en la pantalla */
+            bottom: 20px; /* Distancia desde abajo */
+            right: 30px; /* Distancia desde la derecha */
+            z-index: 99; /* Se asegura de estar por encima de todo */
+            border: none;
+            outline: none;
+            background-color: #2e7d32; /* Verde bosque */
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%; /* Botón circular */
+            font-size: 18px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            transition: background-color 0.3s;
+        }
+
+        #btnSubir:hover {
+            background-color: #1b5e20; /* Verde más oscuro al pasar el cursor */
+        }
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+    <button onclick="topFunction()" id="btnSubir" title="Volver arriba">⬆️</button>
+
+    <header>
+        <h1>Explora Nuestra Hermosa Costa Rica</h1>
+        <p>Descubre los maravillosos parques nacionales de Costa Rica y explora su asombrosa flora y fauna.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="volcanpoas.html">Volcán Poás</a></li>
+            <li><a href="manuel.html">Manuel Antonio</a></li>
+            <li><a href="tortuguero.html">Tortuguero</a></li>
+            <li><a href="corcavado.html">Corcovado</a></li>
+            <li><a href="arenal.html">Arenal</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="poas">
+            <article>
+                <h2>Parque Nacional Volcán Poás</h2>
+                <img src="https://www.adobecar.com/wp-content/uploads/2021/09/volcan-poas-video.gif" alt="Cráter principal del Volcán Poás" width="400">
+                <p>
+                    El <strong>Volcán Poás</strong> es uno de los atractivos más visitados del país. Se eleva a 2.708 metros sobre el nivel del mar y destaca por sus dos cráteres principales: el mayor, de 1,5 km de diámetro, y la hermosa laguna Botos, de aguas frías y origen pluvial. Debido a su actividad constante, desde 1989 se registran emisiones de gases que generan lluvia ácida, moldeando la particular flora de sus alrededores.
+                </p>
+            </article>
+        </section>
+
+        <section id="manuel">
+            <article>
+                <h2>Parque Nacional Manuel Antonio</h2>
+                <img src="https://trasladoscostarica.com/wp-content/uploads/2017/07/Manuel-Antonio.gif" alt="Playa paradisíaca en Manuel Antonio" width="400">
+                <p>
+                    Ubicado en Quepos (provincia de Puntarenas), este parque es uno de los destinos más icónicos y biodiversos de Costa Rica. Su magia radica en la combinación perfecta de senderos de bosque tropical húmedo con <em>playas paradisíacas</em> de arena clara y aguas turquesas, donde es muy fácil cruzarse con monos y perezosos.
+                </p>
+            </article>
+        </section>
+
+        <section id="tortuguero">
+            <article>
+                <h2>Parque Nacional Tortuguero</h2>
+                <img src="https://i0.wp.com/blogdeviajesdepumuki.com/wp-content/uploads/2014/11/CR3489-MOTION.gif?w=1200&ssl=1" alt="Canales fluviales de Tortuguero" width="400">
+                <p>
+                    Ubicado en la provincia de Limón, este "Amazonas costarricense" es famoso a nivel mundial por ser el sitio de desove más importante de la tortuga verde en el Atlántico Occidental. El parque protege una vasta y hermosa red de canales fluviales navegables, lagunas y bosques húmedos tropicales de una biodiversidad inigualable.
+                </p>
+            </article>
+        </section>
+
+        <section id="corcovado">
+            <article>
+                <h2>Parque Nacional Corcovado</h2>
+                <img src="https://images.squarespace-cdn.com/content/v1/631cde98f443f02dd36201fd/69c6b4d6-12b1-47d7-af9b-c7563ba93aef/DSC04833-Edit.jpg" alt="Biodiversidad en el Parque Nacional Corcovado" width="400">
+                <p>
+                    Situado en la Península de Osa, es considerado uno de los lugares con mayor biodiversidad del planeta. Protege más de 42.000 hectáreas de ecosistemas tropicales que albergan el 2,5% de la biodiversidad mundial. De hecho, National Geographic lo describió como "el lugar más intenso del mundo, biológicamente hablando".
+                </p>
+            </article>
+        </section>
+
+        <section id="arenal">
+            <article>
+                <h2>Parque Nacional Volcán Arenal</h2>
+                <img src="https://revistasumma.com/wp-content/uploads/2024/06/costa-rica-1.png" alt="Imponente cono del Volcán Arenal" width="400">
+                <p>
+                    El Volcán Arenal es uno de los símbolos naturales más importantes del país. Destaca en la Zona Norte por su imponente cono casi perfecto de 1.633 metros de altura, rodeado de una densa selva tropical. Aunque tuvo un periodo de altísima actividad eruptiva desde 1968, desde el año 2010 se encuentra en fase de reposo, lo que permite explorar sus faldas de manera segura a través de senderos sobre antiguas coladas de lava petrificada.
+                </p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto y Redes Sociales</h2>
+            <p>¡Conéctate con nosotros para planear tu próximo viaje al paraíso!</p>
+            <ul>
+                <li><strong>Facebook:</strong> <a href="https://www.facebook.com/tu_pagina" target="_blank" rel="noopener noreferrer">Explora Costa Rica</a></li>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/tu_usuario" target="_blank" rel="noopener noreferrer">@ExploraCostaRica</a></li>
+                <li><strong>WhatsApp Principal:</strong> <a href="https://wa.me/50661254277" target="_blank" rel="noopener noreferrer">+506 6125-4277</a></li>
+                <li><strong>WhatsApp Secundario:</strong> <a href="https://wa.me/50685837589" target="_blank" rel="noopener noreferrer">+506 8583-7589</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Más información</h2>
+            <p>
+                Visita el sitio oficial del turismo de Costa Rica:
+                <a href="https://www.visitcostarica.com" target="_blank" rel="noopener noreferrer">
+                    Turismo de Costa Rica
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explora Costa Rica - Proyecto Educativo</p>
+    </footer>
+
+    <script>
+        // Obtenemos el botón mediante su ID
+        let miBoton = document.getElementById("btnSubir");
+
+        // Cuando el usuario hace scroll (baja), se ejecuta la función
+        window.onscroll = function() { scrollFunction() };
+
+        function scrollFunction() {
+            // Si baja más de 300 píxeles desde el tope de la página, muestra el botón
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                miBoton.style.display = "block";
+            } else {
+                // Si está arriba, lo oculta
+                miBoton.style.display = "none";
+            }
+        }
+
+        // Al hacer clic en el botón, esta función lleva la página al tope
+        function topFunction() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth' // Hace que el movimiento de subida sea suave y elegante
+            });
+        }
+    </script>
+
+</body>
+</html>
